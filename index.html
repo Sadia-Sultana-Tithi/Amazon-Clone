@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
     <header>
         <div class="navbar">
             <div class="nav-logo border">
@@ -24,7 +24,7 @@
                 <select class="search-select">
                     <option> All </option>
                 </select>
-                <input placeholder="Search Amazon" class="search-input">
+                <input type="search" placeholder="Search Amazon" class="search-input" aria-label="Search">
                 <div class="search-icon">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
@@ -64,7 +64,7 @@
     </header>
     <div class="hero-section">
         <div class="hero-message">
-            <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="amazon.in">Click here to go to amazon.in</a></p>
+            <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="https://www.amazon.in" target="_blank" rel="noopener">Click here to go to amazon.in</a></p>
         </div>
     </div>
     <div class="shop-section">
@@ -122,7 +122,8 @@
             <div class="box-content">
                 <h2>Laptops for every need</h2>
                 <div class="box-img" style="background-image: url(Images/box8.jpg);"></div>
-            <p>See more</p>
+                <p>See more</p>
+            </div>
         </div>
     </div>
     <div class="recommendation-section">
@@ -135,55 +136,55 @@
         <hr class="line">
     </div>
     <footer>
-        <div class="foot-panel1">
+        <a class="foot-panel1" href="#top">
             Back to top
-        </div>
+        </a>
         <div class="foot-panel2">
-            <ul>
-                <p>Get to know us</p>
+            <div class="foot-col">
+                <h3>Get to know us</h3>
                  <a href="#">Careers</a>
                  <a href="#">Blog</a>
                  <a href="#">About Amazon</a>
                  <a href="#">Investors Relations</a>
                  <a href="#">Amazon Devices</a>
                  <a href="#">Amazon Science</a>
-            </ul>
-            <ul>
-                <p>Make Money with Us</p>
-                 <a >Sell products on Amazon</a>
-                 <a >Sell on Amazon Business</a>
-                 <a >Sell apps on Amazon</a>
-                 <a > Become an Affiliate</a>
-                 <a >Advertise Your Products</a>
-                 <a >Self-Publish with Us</a>
-                 <a>Host an Amazon Hub</a>
+            </div>
+            <div class="foot-col">
+                <h3>Make Money with Us</h3>
+                 <a href="#">Sell products on Amazon</a>
+                 <a href="#">Sell on Amazon Business</a>
+                 <a href="#">Sell apps on Amazon</a>
+                 <a href="#">Become an Affiliate</a>
+                 <a href="#">Advertise Your Products</a>
+                 <a href="#">Self-Publish with Us</a>
+                 <a href="#">Host an Amazon Hub</a>
 
-            </ul>
-            <ul>
-                <p>Amazon Payment Products</p>
+            </div>
+            <div class="foot-col">
+                <h3>Amazon Payment Products</h3>
                  <a href="#">Amazon Business Card</a>
                  <a href="#">Shop with Points</a>
                  <a href="#"> Reload Your Balance</a>
                  <a href="#">Amazon Currency Converter</a>
-            </ul>
-            <ul>
-                <p>Let Us Help You</p>
+            </div>
+            <div class="foot-col">
+                <h3>Let Us Help You</h3>
                  <a href="#">Amazon and COVID-19</a>
                  <a href="#">Your Account</a>
                  <a href="#">Your Orders</a>
                  <a href="#">Shipping Rates & Policies</a>
                  <a href="#">Returns & Replacements</a>
                  <a href="#">Manage Your Content and Devices</a>
-            </ul>
+            </div>
         </div>
         <div class="foot-panel3">
            <div class="logo"></div> 
         </div>
         <div class="foot-panel4">
             <div class="pages">
-                <a>Coditions of Use</a>
-                <a>Privacy Notice</a>
-                <a>Your Ads Privacy Choices</a>
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Your Ads Privacy Choices</a>
             </div>
             <div class="copyright">
                 © 1996-2024, Amazon.com, Inc. or its affiliates 
